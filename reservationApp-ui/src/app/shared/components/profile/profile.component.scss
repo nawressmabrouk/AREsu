@@ -110,7 +110,7 @@
 .overlay {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 950; // above the chat button (900), below Material dialogs (1000) so confirmations stay on top
   display: grid;
   place-items: center;
   padding: var(--space-4);
