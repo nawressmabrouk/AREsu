@@ -52,7 +52,7 @@ export class SpacesComponent implements OnInit {
     {
       label: 'Espaces administratifs & académiques',
       apiValue: 'Espaces_administratifs_academiques',
-      types: ['Laboratoire_de_recherche', 'Salle_de_conference', 'Salle_de_marche/bourse']
+      types: ['Amphitheatre','Laboratoire_de_recherche', 'Salle_de_conference', 'Salle_de_marche/bourse']
     },
     {
       label: "Espaces d'employabilité & d'innovation",
